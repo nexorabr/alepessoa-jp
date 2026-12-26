@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Alê Pessoa Confeitaria | Bolos, tortas e doces em João Pessoa</title>
+<meta name="description" content="Bolos de chocolate, morango e pistache, tortas em fatia e doces. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,500;0,700;1,500;1,700&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2a1710;--cacau2:#3d2217;--fita:#8a5230;--ouro:#d4ad63;--creme:#f8f0e3;--morango:#c8233f;--tx:#2a1710;--m:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:'Schibsted Grotesk',sans-serif;background:var(--creme);color:var(--tx);line-height:1.5;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Cormorant Infant',serif;font-weight:700;line-height:1.02}
+.pic{overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;padding:15px 26px;font-weight:700;text-decoration:none;font-size:16px;border-radius:2px;letter-spacing:.02em}
+.btn.o{background:var(--ouro);color:var(--cacau)}
+.btn.m{background:var(--morango);color:#fff}
+.btn.l{border:2px solid var(--ouro);color:var(--ouro)}
+.btn.d{border:2px solid var(--cacau);color:var(--cacau)}
+.rot{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--fita);margin-bottom:14px}
+.esc .rot{color:var(--ouro)}
+section{padding:72px var(--m)}
+.w{max-width:1120px;margin:0 auto}
+/* menu */
+nav{position:sticky;top:0;z-index:20;background:var(--cacau);display:flex;justify-content:space-between;align-items:center;padding:12px var(--m);border-bottom:1px solid #5a3a28}
+nav b{font-family:'Cormorant Infant',serif;font-style:italic;color:var(--ouro);font-size:22px}
+nav .btn{padding:9px 16px;font-size:14px}
+/* topo */
+.top{background:var(--cacau);color:var(--creme);padding:0}
+.top .pic{aspect-ratio:16/10}
+.top .tx{padding:40px var(--m) 56px}
+.top h1{font-size:clamp(46px,13vw,92px);margin-bottom:18px}
+.top h1 em{color:var(--ouro);font-weight:500}
+.top p{max-width:460px;margin-bottom:26px;color:#e6d6c2}
+.bt{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--ouro);color:var(--cacau);padding:18px var(--m);text-align:center;font-weight:700}
+.faixa span{font-family:'Cormorant Infant',serif;font-size:30px;margin-right:8px}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(38px,9vw,62px);margin-bottom:12px}
+.vit .intro{max-width:540px;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.card{background:#fff;box-shadow:8px 8px 0 var(--fita);min-width:0}
+.card .pic{aspect-ratio:4/3.4}
+.card div.t{padding:20px 22px 24px}
+.card h3{font-size:30px;margin-bottom:6px}
+.card p{font-size:15px;margin-bottom:16px;color:#5a4636}
+.card .btn{padding:11px 18px;font-size:14px}
+/* casa */
+.casa{background:var(--fita);color:var(--creme)}
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.casa .pic{aspect-ratio:4/4.4}
+.casa p{margin-bottom:14px;max-width:480px}
+.casa .rot{color:#fbe6c4}
+.frase{background:var(--cacau);color:var(--creme);text-align:center;padding:90px var(--m)}
+.frase p{font-family:'Cormorant Infant',serif;font-size:clamp(34px,8vw,64px);line-height:1.12;max-width:820px;margin:0 auto;font-weight:500;font-style:italic}
+/* galeria */
+.gal .gr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:26px}
+.gal .pic{aspect-ratio:1/1}
+.gal .pic.a{grid-column:1/3;aspect-ratio:16/10}
+.gal .pic.b{grid-column:1/3;aspect-ratio:16/8}
+/* dep */
+.dep{background:#efe0c9}
+.dep .gd{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:26px}
+.dep figure{background:var(--cacau);color:var(--creme);padding:30px 26px}
+.dep .st{color:var(--ouro);letter-spacing:.2em;margin-bottom:12px}
+.dep blockquote{font-size:17px;margin-bottom:18px}
+.dep figcaption{font-weight:700;color:var(--ouro);font-size:14px}
+/* pedido */
+.ped{background:var(--cacau);color:var(--creme)}
+.ped form{max-width:620px;margin-top:22px}
+.ped fieldset{border:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:20px}
+.ped legend{font-weight:700;margin-bottom:12px;color:var(--ouro)}
+.ped label{display:block;min-width:0}
+.ped fieldset label{border:2px solid #6a4632;padding:14px;cursor:pointer;font-weight:500}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--ouro);border-color:var(--ouro);color:var(--cacau);font-weight:700}
+.ped label:has(:focus-visible){outline:3px solid var(--morango);outline-offset:2px}
+.ped input[type=checkbox]{margin-right:8px;accent-color:var(--morango)}
+.ped input[type=text]{width:100%;padding:14px;border:2px solid #6a4632;background:#fff;font:inherit;margin:8px 0 18px}
+.ped [data-msg]{background:#3d2217;padding:16px;margin-bottom:18px;font-size:15px;border-left:4px solid var(--ouro)}
+/* duvidas */
+.duv details{border-bottom:2px solid var(--cacau);padding:18px 0}
+.duv summary{font-weight:700;cursor:pointer;font-size:18px}
+.duv p{margin-top:10px;max-width:640px}
+.duv .w{max-width:760px}
+/* horario */
+.hor{background:var(--morango);color:#fff}
+.hor .rot{color:#ffd9de}
+.hor ul{list-style:none;margin:22px 0}
+.hor li{display:flex;justify-content:space-between;border-bottom:1px solid #e0647a;padding:11px 0;font-size:17px}
+.hor .end{font-size:19px;margin-bottom:22px}
+.hor .btn{background:#fff;color:var(--morango)}
+footer{background:var(--cacau);color:#bba58f;text-align:center;padding:36px var(--m) 110px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;text-align:center;background:var(--morango);color:#fff;padding:15px;font-weight:700;text-decoration:none;transform:translateY(170%);transition:transform .35s}
+.fixo.v{transform:none}
+@media(min-width:820px){
+ :root{--m:48px}
+ section{padding:110px var(--m)}
+ .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}
+ .top .pic{order:2;aspect-ratio:auto;height:100%}
+ .top .tx{padding:90px var(--m);align-self:center}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
+ .casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px}
+ .gal .gr{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .gal .pic.a{grid-column:1/3;grid-row:1/3;aspect-ratio:auto}
+ .gal .pic.b{grid-column:3/5;aspect-ratio:16/8}
+ .dep .gd{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fixo{display:none}
+}
+</style></head><body>
+<nav><b>Alê Pessoa</b><a class="btn o" data-btn data-botao-topo href="https://wa.me/5583991515777?text=Oi%21%20Vim%20pelo%20site%20da%20Al%C3%AA%20Pessoa%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+
+<header class="top esc">
+ <div class="pic"><img src="img/hero.jpg" width="1200" height="674" alt="Bolo de chocolate coberto de morangos, com fita Alê Pessoa Confeitaria" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="rot">Confeitaria em Miramar, João Pessoa</p>
+  <h1 data-abre="0">Bolo com <em>fita e laço</em>, do jeito que se dá de presente.</h1>
+  <p data-abre="1">Bolos de chocolate, morango e pistache, tortas em fatia e doces. Escolha e peça pelo WhatsApp.</p>
+  <div class="bt" data-cta-topo data-abre="2"><a class="btn o" data-btn href="#vitrine">Ver a vitrine</a><a class="btn l" data-btn href="https://wa.me/5583991515777?text=Oi%21%20Vim%20pelo%20site%20da%20Al%C3%AA%20Pessoa%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+ </div>
+</header>
+<div class="faixa"><span>4,4</span> no Google, de 553 avaliações</div>
+
+<section class="vit" id="vitrine"><div class="w">
+ <p class="rot">A vitrine</p><h2>Quatro para começar</h2>
+ <p class="intro">Fotos da casa. Clique em pedir e a mensagem já vai pronta para o WhatsApp.</p>
+ <div class="cards">
+  <article class="card" data-entra="sobe"><div class="pic"><img src="img/brigadeiro.jpg" width="1200" height="1200" loading="lazy" alt="Bolo de chocolate com brigadeiros e laço de fita marrom"></div><div class="t"><h3>Chocolate com brigadeiros</h3><p>Cobertura de chocolate, brigadeiros e cremes no topo, laço de fita marrom.</p><a class="btn m" data-btn href="https://wa.me/5583991515777?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20chocolate%20com%20brigadeiros%20e%20la%C3%A7o.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card" data-entra="sobe"><div class="pic"><img src="img/creme.jpg" width="1120" height="1000" loading="lazy" alt="Bolo de camadas com creme e morangos e laço branco"></div><div class="t"><h3>Camadas com morango</h3><p>Massa aparente em camadas, bicos de creme, morangos e laço de fita branca.</p><a class="btn m" data-btn href="https://wa.me/5583991515777?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20camadas%20com%20morango%20e%20la%C3%A7o%20branco.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card" data-entra="sobe"><div class="pic"><img src="img/verde.jpg" width="840" height="940" loading="lazy" alt="Bolo com creme verde e laço verde na vitrine"></div><div class="t"><h3>Creme verde com laço</h3><p>Camadas com creme verde, bicos no topo e laço de fita verde.</p><a class="btn m" data-btn href="https://wa.me/5583991515777?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20creme%20verde%20com%20la%C3%A7o.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card" data-entra="sobe"><div class="pic"><img src="img/fatias.jpg" width="1200" height="771" loading="lazy" alt="Tortas e bolos em fatia na vitrine refrigerada"></div><div class="t"><h3>Tortas em fatia</h3><p>Tortas e bolos para comer na casa, direto da vitrine.</p><a class="btn m" data-btn href="https://wa.me/5583991515777?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20tortas%20em%20fatia%20de%20hoje." target="_blank" rel="noopener">Pedir este</a></div></article>
+ </div>
+</div></section>
+
+<section class="casa esc"><div class="w g">
+ <div data-entra="foto"><div class="pic"><img src="img/varanda.jpg" width="1200" height="1114" loading="lazy" alt="Varanda da confeitaria com plantas penduradas"></div></div>
+ <div><p class="rot">A casa</p><h2>Café, bolo e uma varanda verde</h2>
+ <p>A Alê Pessoa fica na R. Joaquim Avundano, 36, no Miramar. Dá para escolher na vitrine e sentar para comer, com plantas por todo lado.</p>
+ <p>Quer levar um bolo para casa ou presentear alguém? Monte o pedido logo abaixo.</p></div>
+</div></section>
+
+<div class="frase"><p data-palavras>Chocolate, creme e uma fita bem amarrada.</p></div>
+
+<section class="gal"><div class="w">
+ <p class="rot">Por dentro</p><h2>A casa em fotos</h2>
+ <div class="gr">
+  <div class="pic a" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" width="1200" height="900" loading="lazy" alt="Vitrine de bolos com laços de fita"></div></div>
+  <div class="pic"><img src="img/logo.jpg" width="1200" height="640" loading="lazy" alt="Logo Alê Pessoa Confeitaria na parede"></div>
+  <div class="pic"><img src="img/mesa.jpg" width="1000" height="1100" loading="lazy" alt="Mesa e cadeira na varanda"></div>
+  <div class="pic b"><img src="img/balcao.jpg" width="675" height="1200" style="object-position:50% 70%" loading="lazy" alt="Balcão com vitrine de tortas e doces"></div>
+ </div>
+</div></section>
+
+<section class="dep"><div class="w">
+ <p class="rot">No Google</p><h2>Quem deu 5 estrelas</h2>
+ <div class="gd">
+  <figure><div class="st">★★★★★</div><blockquote>“Pedi uma fatia de bolo de pistache que vem com duplo recheio e algumas sementes de pistache por cima. Não é enjoativo, é uma delícia. O capuccino com chantilly e canela, tem um gosto único, se tornou um dos melhores pra mim. Recomendo”</blockquote><figcaption>Thalis O., no Google</figcaption></figure>
+  <figure><div class="st">★★★★★</div><blockquote>“Encomendamos a torta de Bem Casado, para um aniversário ....super bem recheada e sabor muito gostoso. 😋🍰👍”</blockquote><figcaption>Cintia P., no Google</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="ped esc"><div class="w">
+ <p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2>
+ <form data-pedido="5583991515777" data-oi="Oi, Alê Pessoa! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e para quando fica pronto?">
+  <fieldset><legend>Marque o que quiser</legend>
+   <label><input type="checkbox" value="bolo de chocolate com brigadeiros">Bolo de chocolate</label>
+   <label><input type="checkbox" value="bolo de camadas com morango">Bolo com morango</label>
+   <label><input type="checkbox" value="bolo de creme verde">Bolo de creme verde</label>
+   <label><input type="checkbox" value="tortas em fatia">Tortas em fatia</label>
+   <label><input type="checkbox" value="torta de bem casado">Torta de bem casado</label>
+   <label><input type="checkbox" value="bolo de pistache">Bolo de pistache</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Alê Pessoa! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn o" data-btn data-envia href="https://wa.me/5583991515777" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv"><div class="w">
+ <p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque o que quer no "Monte o pedido" e toque em enviar. A mensagem abre pronta no WhatsApp da confeitaria.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o bolo e o tamanho. Pergunte no WhatsApp.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Dá para ir até a confeitaria?</summary><p>Dá sim. Fica na R. Joaquim Avundano, 36, Miramar, João Pessoa. Abre de terça a domingo, das 12h às 21h.</p></details>
+ <details><summary>Posso encomendar um bolo?</summary><p>Pergunte no WhatsApp qual bolo você quer e para quando.</p></details>
+</div></section>
+
+<section class="hor esc"><div class="w">
+ <p class="rot">Horário e endereço</p><h2>Venha</h2>
+ <ul><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a domingo</span><span>12h às 21h</span></li></ul>
+ <p class="end">R. Joaquim Avundano, 36<br>Miramar, João Pessoa - PB</p>
+ <a class="btn" data-btn href="https://wa.me/5583991515777?text=Oi%21%20Vim%20pelo%20site%20da%20Al%C3%AA%20Pessoa%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+<footer>Alê Pessoa Confeitaria · Miramar, João Pessoa</footer>
+<a class="fixo" id="fx" href="https://wa.me/5583991515777?text=Oi%21%20Vim%20pelo%20site%20da%20Al%C3%AA%20Pessoa%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('v',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
